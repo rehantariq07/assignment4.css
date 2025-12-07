@@ -3,92 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Simple Calculator</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <div>
-     <header class="header">
-      <div class="logo">MyPortfolio</div>
-      <nav class="nav">
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-      </nav>
-     </header>
-
-   
-     <section class="hero" id="home">
-     <div class="hero-left">
-      <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYILw6zLYT6dQP_pIG6QlV6wqlQc1IlCjvWy9Hlu0aPjZnTmTXGE933MWoaqAVXcj26JVU_udX" alt="Profile Picture">
-     </div>
-     <div class="hero-right">
-      <h1>Hi, I'm Rehan!</h1>
-      <p>I'm a Front-End Developer passionate about creating beautiful and functional web experiences.</p>
-      <button class="hire-btn">Hire Me</button>
-      </div>
-      </section>
-
-     <section class="skills" id="about">
-     <h2>My Skills</h2>
-      <div class="skills-container">
-      <div class="skill-box">HTML</div>
-      <div class="skill-box">CSS</div>
-      <div class="skill-box">JavaScript</div>
-      <div class="skill-box">React</div>
-      </div>
-     </section>
-
-     
-     <section class="projects" id="projects">
-     <h2>Projects</h2>
-     <div class="project-container">
-      <div class="project-card">
-        <h3>Portfolio Website</h3>
-        <p>A personal portfolio built with HTML, CSS, and Flexbox.</p>
-      </div>
-      <div class="project-card">
-        <h3>Todo App</h3>
-        <p>A simple yet powerful todo list made with React.</p>
-      </div>
-      <div class="project-card">
-        <h3>Weather App</h3>
-        <p>Displays weather information using API integration.</p>
-      </div>
-      <div class="project-card">
-        <h3>Blog Page</h3>
-        <p>Responsive blog layout created with Flexbox.</p>
-      </div>
-     </div>
-      </section>
-
-    
-     <section class="contact" id="contact">
-      <h2>Contact Me</h2>
-     <div class="contact-container">
-      <form class="contact-form">
-        <input type="text" placeholder="Your Name" required>
-        <input type="email" placeholder="Your Email" required>
-        <textarea rows="5" placeholder="Your Message" required></textarea>
-        <button type="submit">Send Message</button>
-      </form>
-      <div class="social-links">
-        <h3>Follow Me</h3>
-        <a href="#">LinkedIn</a>
-        <a href="https://github.com/rehantariq07">GitHub</a>
-        <a href="#">Twitter</a>
-      </div>
-    
-     </section>
-
-     <footer class="footer">
-      <p>© 2025 MyPortfolio. All rights reserved.</p>
-      </footer>
-      </div>
-
-      </div>
-     
+    <div class="calculator">
+        <div class="display">
+            <input type="text" id="display" readonly>
+        </div>
+        <div class="buttons">
+            <button class="btn clear">C</button>
+            <button class="btn operator">/</button>
+            <button class="btn operator">*</button>
+            <button class="btn operator">-</button>
+            <button class="btn number">7</button>
+            <button class="btn number">8</button>
+            <button class="btn number">9</button>
+            <button class="btn operator">+</button>
+            <button class="btn number">4</button>
+            <button class="btn number">5</button>
+            <button class="btn number">6</button>
+            <button class="btn equals">=</button>
+            <button class="btn number">1</button>
+            <button class="btn number">2</button>
+            <button class="btn number">3</button>
+            <button class="btn number">0</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
 </body>
 </html>
